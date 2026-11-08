@@ -1,0 +1,5 @@
+run/
+*.zip
+hourly.csv
+.venv/
+__pycache__/
