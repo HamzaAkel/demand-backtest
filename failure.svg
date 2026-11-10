@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 936 416" role="img">
+<title>October 30, 2012. Both methods overestimate the evening peak.</title>
+<rect width="936" height="416" rx="14" fill="#101d2c"/>
+<g font-family="system-ui,sans-serif" fill="#dae6f1" font-size="14">
+<text x="34" y="40" font-weight="700" font-size="23">The commute that never peaked</text>
+<text x="34" y="68">30 Oct 2012   /   rentals per hour</text>
+<path d="M64 330.0H892" stroke="#304254"/>
+<text x="52" y="335.0" text-anchor="end">0</text>
+<path d="M64 285.0H892" stroke="#304254"/>
+<text x="52" y="290.0" text-anchor="end">200</text>
+<path d="M64 240.0H892" stroke="#304254"/>
+<text x="52" y="245.0" text-anchor="end">400</text>
+<path d="M64 195.0H892" stroke="#304254"/>
+<text x="52" y="200.0" text-anchor="end">600</text>
+<path d="M64 150.0H892" stroke="#304254"/>
+<text x="52" y="155.0" text-anchor="end">800</text>
+<path d="M64 105.0H892" stroke="#304254"/>
+<text x="52" y="110.0" text-anchor="end">1000</text>
+<text x="64" y="355" text-anchor="middle">00:00</text>
+<text x="172" y="355" text-anchor="middle">03:00</text>
+<text x="280" y="355" text-anchor="middle">06:00</text>
+<text x="388" y="355" text-anchor="middle">09:00</text>
+<text x="496" y="355" text-anchor="middle">12:00</text>
+<text x="604" y="355" text-anchor="middle">15:00</text>
+<text x="712" y="355" text-anchor="middle">18:00</text>
+<text x="820" y="355" text-anchor="middle">21:00</text>
+<text x="548" y="48" fill="#a9bace" font-weight="600">Last week</text>
+<circle cx="532" cy="261.82" r="3" fill="#a9bace"/>
+<path d="M532 261.82L568 263.40" stroke="#a9bace" stroke-width="3"/>
+<circle cx="568" cy="263.40" r="3" fill="#a9bace"/>
+<path d="M568 263.40L604 252.15" stroke="#a9bace" stroke-width="3"/>
+<circle cx="604" cy="252.15" r="3" fill="#a9bace"/>
+<path d="M604 252.15L640 208.27" stroke="#a9bace" stroke-width="3"/>
+<circle cx="640" cy="208.27" r="3" fill="#a9bace"/>
+<path d="M640 208.27L676 118.95" stroke="#a9bace" stroke-width="3"/>
+<circle cx="676" cy="118.95" r="3" fill="#a9bace"/>
+<path d="M676 118.95L712 144.15" stroke="#a9bace" stroke-width="3"/>
+<circle cx="712" cy="144.15" r="3" fill="#a9bace"/>
+<path d="M712 144.15L748 221.55" stroke="#a9bace" stroke-width="3"/>
+<circle cx="748" cy="221.55" r="3" fill="#a9bace"/>
+<path d="M748 221.55L784 244.72" stroke="#a9bace" stroke-width="3"/>
+<circle cx="784" cy="244.72" r="3" fill="#a9bace"/>
+<path d="M784 244.72L820 263.62" stroke="#a9bace" stroke-width="3"/>
+<circle cx="820" cy="263.62" r="3" fill="#a9bace"/>
+<path d="M820 263.62L856 286.35" stroke="#a9bace" stroke-width="3"/>
+<circle cx="856" cy="286.35" r="3" fill="#a9bace"/>
+<path d="M856 286.35L892 305.02" stroke="#a9bace" stroke-width="3"/>
+<circle cx="892" cy="305.02" r="3" fill="#a9bace"/>
+<text x="670" y="48" fill="#ffae6c" font-weight="600">Ridge</text>
+<circle cx="532" cy="274.70" r="3" fill="#ffae6c"/>
+<path d="M532 274.70L568 276.00" stroke="#ffae6c" stroke-width="3"/>
+<circle cx="568" cy="276.00" r="3" fill="#ffae6c"/>
+<path d="M568 276.00L604 268.39" stroke="#ffae6c" stroke-width="3"/>
+<circle cx="604" cy="268.39" r="3" fill="#ffae6c"/>
+<path d="M604 268.39L640 234.45" stroke="#ffae6c" stroke-width="3"/>
+<circle cx="640" cy="234.45" r="3" fill="#ffae6c"/>
+<path d="M640 234.45L676 147.88" stroke="#ffae6c" stroke-width="3"/>
+<circle cx="676" cy="147.88" r="3" fill="#ffae6c"/>
+<path d="M676 147.88L712 161.50" stroke="#ffae6c" stroke-width="3"/>
+<circle cx="712" cy="161.50" r="3" fill="#ffae6c"/>
+<path d="M712 161.50L748 224.04" stroke="#ffae6c" stroke-width="3"/>
+<circle cx="748" cy="224.04" r="3" fill="#ffae6c"/>
+<path d="M748 224.04L784 249.33" stroke="#ffae6c" stroke-width="3"/>
+<circle cx="784" cy="249.33" r="3" fill="#ffae6c"/>
+<path d="M784 249.33L820 273.82" stroke="#ffae6c" stroke-width="3"/>
+<circle cx="820" cy="273.82" r="3" fill="#ffae6c"/>
+<path d="M820 273.82L856 286.60" stroke="#ffae6c" stroke-width="3"/>
+<circle cx="856" cy="286.60" r="3" fill="#ffae6c"/>
+<path d="M856 286.60L892 301.79" stroke="#ffae6c" stroke-width="3"/>
+<circle cx="892" cy="301.79" r="3" fill="#ffae6c"/>
+<text x="792" y="48" fill="#64e8cf" font-weight="600">Observed</text>
+<circle cx="532" cy="303.90" r="3" fill="#64e8cf"/>
+<path d="M532 303.90L568 301.65" stroke="#64e8cf" stroke-width="3"/>
+<circle cx="568" cy="301.65" r="3" fill="#64e8cf"/>
+<path d="M568 301.65L604 302.10" stroke="#64e8cf" stroke-width="3"/>
+<circle cx="604" cy="302.10" r="3" fill="#64e8cf"/>
+<path d="M604 302.10L640 307.95" stroke="#64e8cf" stroke-width="3"/>
+<circle cx="640" cy="307.95" r="3" fill="#64e8cf"/>
+<path d="M640 307.95L676 302.10" stroke="#64e8cf" stroke-width="3"/>
+<circle cx="676" cy="302.10" r="3" fill="#64e8cf"/>
+<path d="M676 302.10L712 297.82" stroke="#64e8cf" stroke-width="3"/>
+<circle cx="712" cy="297.82" r="3" fill="#64e8cf"/>
+<path d="M712 297.82L748 304.12" stroke="#64e8cf" stroke-width="3"/>
+<circle cx="748" cy="304.12" r="3" fill="#64e8cf"/>
+<path d="M748 304.12L784 311.77" stroke="#64e8cf" stroke-width="3"/>
+<circle cx="784" cy="311.77" r="3" fill="#64e8cf"/>
+<path d="M784 311.77L820 315.60" stroke="#64e8cf" stroke-width="3"/>
+<circle cx="820" cy="315.60" r="3" fill="#64e8cf"/>
+<path d="M820 315.60L856 315.15" stroke="#64e8cf" stroke-width="3"/>
+<circle cx="856" cy="315.15" r="3" fill="#64e8cf"/>
+<path d="M856 315.15L892 321.23" stroke="#64e8cf" stroke-width="3"/>
+<circle cx="892" cy="321.23" r="3" fill="#64e8cf"/>
+<text x="34" y="394" fill="#b4c6da">Gaps indicate unreported hours. Source: UCI Bike Sharing, H. Fanaee-T (CC BY 4.0).</text></g></svg>
